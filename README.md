@@ -82,3 +82,7 @@ docker compose config -q
 ```sh
 MARKET_E2E=1 go test -count=1 -v ./integration
 ```
+
+## Использование ИИ
+
+ИИ помогал проектировать архитектуру микросервисов и разрабатывать тесты.
